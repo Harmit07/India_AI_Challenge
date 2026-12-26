@@ -2,6 +2,15 @@
 
 A real-time, mobile-first cricket match centre powered by **Spring Boot 3.4 (Java 21)**, **Python FastAPI AI service**, **React 19 + TypeScript + Tailwind CSS v4 (PWA)**, **native WebSockets**, **PostgreSQL**, and **Redis Pub/Sub** horizontal scaling.
 
+## Live Deployment
+
+- **Frontend (Vercel):** https://krikbuzz-live-six-beta.vercel.app
+- **Backend API & WebSocket (Railway):** https://backend-production-6933d70b.up.railway.app
+- **Health Check:** https://backend-production-6933d70b.up.railway.app/api/health
+- **AI Service:** Internal Railway private service (`ai-service:8001`, called directly by Spring Boot)
+
+> The always-live `demo` match simulator runs at `SIMULATOR_INTERVAL_MS=2500` (strictly ≥ 1 ball every 3s). The hosted backend runs H2 (PostgreSQL compatibility mode) with zero-key deterministic AI fallbacks by default; PostgreSQL, Redis Pub/Sub (G1), and LLM keys (`GEMINI_API_KEY` / `GROQ_API_KEY` / `OPENROUTER_API_KEY` / `OPENAI_API_KEY`) are all supported via environment variables.
+
 ## Features Status
 
 | ID | Requirement | Status | Notes |
