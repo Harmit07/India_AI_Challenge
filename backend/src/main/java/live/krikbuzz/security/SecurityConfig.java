@@ -97,7 +97,7 @@ public class SecurityConfig {
         if (origins.contains("*")) {
             config.setAllowedOriginPatterns(List.of("*"));
         } else {
-            config.setAllowedOrigins(origins);
+            config.setAllowedOriginPatterns(origins);
         }
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("*"));
